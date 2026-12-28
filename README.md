@@ -32,7 +32,7 @@
 
 ### `> inventory`
 
-<sub>a very serious table of tech i know. i was told this is professional. this is for the recruiters. this better secure me a job.</sub>
+<sub>a table of tech i know. this is for u the recruiters. this better secure me a job.</sub>
 
 <table>
 <tr><th></th><th align="left">comfortable</th><th align="left">familiar</th></tr>
@@ -49,7 +49,7 @@
 
 ### `> load cartridge`
 
-<sub>proof that i can do the things in the table above. click, i beg.</sub>
+<sub>proof that i can do the things in the table above.</sub>
 
 | | project | what it is | built with |
 |---|---|---|---|
